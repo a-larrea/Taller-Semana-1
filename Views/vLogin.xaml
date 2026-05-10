@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="alarreaT1.Views.vLogin"
+             Title="Login">
+
+    <VerticalStackLayout Padding="30" Spacing="15"
+                         VerticalOptions="Center">
+
+        <Image Source="dotnet_bot.png"
+               WidthRequest="120"
+               HorizontalOptions="Center"/>
+
+        <Label Text="Ingreso al sistema"
+               FontSize="28"
+               TextColor="Blue"
+               HorizontalTextAlignment="Center"/>
+
+        <Entry x:Name="txtUsuario"
+               Placeholder="Usuario"/>
+
+        <Entry x:Name="txtClave"
+               Placeholder="Contraseña"
+               IsPassword="True"/>
+
+        <Button Text="Ingresar"
+                Clicked="Button_Clicked"/>
+
+    </VerticalStackLayout>
+</ContentPage>

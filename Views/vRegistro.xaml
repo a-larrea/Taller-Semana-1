@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="alarreaT1.Views.vRegistro"
+             Title="vRegistro">
+    <ScrollView>
+        <VerticalStackLayout
+        Spacing="10"
+        Padding="20">
+
+            <Label 
+            Text="FASE A - GRADO"
+            TextColor="Blue"
+            FontSize="30"
+            HorizontalTextAlignment="Center"/>
+
+            <Label 
+           Text="Formulario de registro"
+           TextColor="Black"
+           FontSize="18"
+           HorizontalTextAlignment="Center"/>
+
+            <Label 
+           Text="Complete la siguiente información para realizar su inscripción"
+           TextColor="Black"
+           FontSize="18"
+           HorizontalTextAlignment="Center"/>
+
+            <Label 
+           Text="Datos Personales"
+           TextColor="Brown"
+           FontSize="15"/>
+
+            <Entry x:Name="TxtIdentificacion"
+               Placeholder="Cédula"/>
+            <Entry x:Name="TxtApellidos"
+               Placeholder="Apellidos"/>
+            <Entry x:Name="TxtNombres"
+                Placeholder="Nombres Completos"/>
+
+            <Entry x:Name="TxtTelefono"
+               Placeholder="Teléfono personal"/>
+            <Entry x:Name="TxtCorreo"
+               Placeholder="Correo personal"/>
+            <Entry x:Name="TxtConfirmarCorreo"
+               Placeholder="Confirmar correo"/>
+
+            <Label Text="Carrera:"/>
+            <Entry Text="INFORMÁTICA"/>
+
+            <Label Text="Modalidad:"/>
+            <Entry Text="EN LÍNEA"/>
+
+            <Label Text="Campus:"/>
+            <Entry Text="Campus Matriz - Francisco Pizarro E4-142 y Marieta de Veintimilla"/>
+
+            <Image Source="https://sige.uisrael.edu.ec/imagenes/LogosUISRAEL/emprende.png"
+                   WidthRequest="500"/>
+            <Image Source="info.png"
+                   WidthRequest="200"/>
+
+            <Button x:Name="btnEnviar"
+                Text="Enviar Inscripción"
+                Clicked="btnEnviar_Clicked"/>
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
